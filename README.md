@@ -1,5 +1,11 @@
 # Zigzag Vulture — cbBTC dip buyer for btc-race-24h-20261130-0200
 
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/Kh43t/btc-race-24h-20261130-0200/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/Kh43t/btc-race-24h-20261130-0200/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
+Built for the [make.fun bounty "Race a BTC trading bot live for 24 hours"](https://make.fun/bounty/btc-race-24h-20261130-0200) — a live 24-hour BTC trading race with $100 in USDC at stake.
+
 Long-only bot trading Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute
 on-chain bars, in the `agent-fun/bars-replay/v1` replay. Node 22 entrypoint
 (`main.ts`, erasable TypeScript, standard library only), integer (BigInt)
@@ -55,7 +61,7 @@ tested and rejected (they lose on the V-days or on this window).
 - L1 regrade reproduced byte for byte. The grade matches the offline
   simulator to the cent, which validates the simulator's market model.
 - result_sha256
-  `8e19c9407bad1197a784f9820b0bcda31ce6b8f6c15f029d90863d884a9b8f5b`
+  `b4d5aeeac0499a4325c2003887a032066f585a1c3795abe9a6b7e1dc1d1c9a1a`
   (server runs Node 22.23.4, so the server sha will differ — the score
   should match).
 - action_log_sha256
